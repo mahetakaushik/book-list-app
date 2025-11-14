@@ -8,8 +8,8 @@
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
-   cd <project-folder>
+   git clone https://github.com/mahetakaushik/book-list-app
+   cd book-list-app
    ```
 
 2. **Install dependencies**
